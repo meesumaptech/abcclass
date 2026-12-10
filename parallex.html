@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *
+    {
+        margin: 0;
+        padding: 0;
+    }
+    html
+    {
+        scroll-behavior: smooth;
+    }
+    section
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 60px;
+        color: white;
+        font-family: sans-serif;
+    }
+    a
+    {
+        font-size: 16px;
+    }
+    section:nth-child(1)
+    {
+        width: 100%;
+        height: 100vh;
+        background: url("https://images.pexels.com/photos/34448034/pexels-photo-34448034.jpeg");
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+    }
+    section:nth-child(2)
+    {
+        width: 100%;
+        height: 100vh;
+        background: url("https://images.pexels.com/photos/3218443/pexels-photo-3218443.jpeg");
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+    }
+    section:nth-child(3)
+    {
+        width: 100%;
+        height: 100vh;
+        background: url("https://images.pexels.com/photos/19868382/pexels-photo-19868382.jpeg");
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+    }
+</style>
+<body>
+    <section id="section1">
+        <h1>Section 1</h1>
+        <a href="#section2">Section2</a>
+        <a href="#section3">Section3</a>
+    </section>
+    <section id="section2">
+        <h1>Section 2</h1>
+        <a href="#section1">Section1</a>
+        <a href="#section3">Section3</a>
+    </section>
+    <section id="section3">
+        <h1>Section 3</h1>
+        <a href="#section1">Section1</a>
+        <a href="#section2">Section2</a>
+    </section>
+</body>
+</html>

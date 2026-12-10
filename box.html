@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<style>
+    *
+    {
+        margin: 0px;
+    }
+    .container
+    {
+        width: 100%;
+        height: 100vh; /* View-Port Height */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .box
+    {
+        width: 400px;
+        height: 400px;
+        background-color: white;
+        position: relative;
+        border-radius: 50%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        border: 10px solid lightgray;
+    }
+    .innerbox
+    {
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+        position: absolute;
+        top:0%;
+        right: 0%;
+        border-radius: 50%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    i{
+        font-size: 150px;
+        color: grey;
+        z-index: 10;
+    }
+
+    i:hover
+    {
+        color: orange;
+    }
+
+    span
+    {
+        color: white;
+        font-size: 50px;
+    }
+</style>
+<body>
+    <div class="container">
+        
+        <div class="box">
+            <i class="fa fa-shopping-cart"></i>
+            <div class="innerbox">
+                <span>0</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

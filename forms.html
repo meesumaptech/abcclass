@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    input[type="text"]
+    {
+        width: 50%;
+        height: 50px;
+        padding: 0px 20px;
+        color: red;
+        outline: none; 
+    }
+
+    input[type="text"]:focus
+    {
+        background-color: yellow;
+    }
+    input[type="password"]
+    {
+        color: red;
+    }
+</style>
+<body>                                                                            
+    <form method="post" action="">
+        <label>Full Name</label>
+        <input type="text" required name="txtname" placeholder="Enter Your Full Name" minlength="3" maxlength="25" />
+        <br><br>
+        <!-- xxxxx -->
+        <label>Email Address</label>
+        <input required name="txtemail" type="email" />
+        <br><br>
+        <!-- xxxxx -->
+        <label for="">Age</label>
+        <input required type="number" min="18" max="50" />
+        <br><br>
+        <!-- xxxxx -->
+        <label>Password</label>
+        <input name="txtpass" type="password"/>
+        <br><br>
+        <!-- xxxxx -->
+        <label>Contact</label>
+        <input type="text"/>
+        <br><br>
+        <!-- xxxxx -->
+        <label>Gender</label>
+        <span>Male</span><input required type="radio" name="gender"/>
+        <span>Female</span><input type="radio" name="gender"/>
+        <span>Others</span><input type="radio" name="gender"/>
+        <br><br>
+        <!-- xxxxx -->
+        <label for="">Date of Birth</label>
+        <input type="datetime-local"/>
+        <br><br>
+        <!-- xxxxx -->
+        <input type="color"/>
+        <br><br>
+        <!-- xxxxx -->
+        <label>Education</label>
+        Matriculation <input required type="checkbox" />
+        Intermediate <input type="checkbox" />
+        Bachelors <input type="checkbox" />
+        Masters <input type="checkbox" />
+        <br><br>
+        <!-- xxxxx -->
+        <label>Country</label>
+        <select>
+            <option selected disabled >Select Country</option>
+            <option>Pakistan</option>
+            <option>Bangladesh</option>
+            <option>Malysia</option>
+        </select>
+        <br><br>
+        <!-- xxxxx -->
+        <label>File</label>
+        <input type="file" />
+        <br><br>
+        <!-- xxxxx -->
+        <label>Message</label>
+        <textarea rows="20" cols="50"></textarea>
+        <br>
+        <!-- xxxxx -->
+        <input type="button" value="Submit"/>
+        <input name="btnsub" type="submit" value="Submit"/>
+        <button type="submit">Submit Form</button>
+    </form>
+</body>
+</html>

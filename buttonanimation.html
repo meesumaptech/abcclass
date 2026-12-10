@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *
+    {
+        margin: 0;
+        padding: 0;
+    }
+
+    body
+    {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+    }
+
+    button
+    {
+        padding: 20px 50px;
+        border: 5px solid transparent;
+        background: linear-gradient(white, white) padding-box,
+         linear-gradient(90deg,
+            #f02a2b,blue,#ff26ff
+         ) border-box;
+         background-size: 100% 100%, 300% 300%;
+         background-position: 0 0, 50%;
+        cursor: pointer;
+        border-radius: 10px;
+
+        animation: anim 3s infinite;
+        animation-direction: alternate;
+    }
+
+    @keyframes anim
+    {
+        0%
+        {
+            background-position: 0 0, 0% 50%;
+        }
+        50%
+        {
+            background-position: 0 0, 100% 50%;
+        }
+        100%
+        {
+            background-position: 0 0, 200% 50%;
+        }
+    }
+</style>
+<body>
+    <button>Contact Us</button>
+</body>
+</html>
